@@ -1,0 +1,41 @@
+# ── Python ──────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+env/
+.venv/
+*.egg
+
+# ── Database ─────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Environment Variables ────────────
+.env
+*.env.local
+
+# ── IDE & OS ─────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── Logs ─────────────────────────────
+*.log
+logs/
+
+# ── AI / ML ──────────────────────────
+*.pkl
+*.joblib
+*.h5
+*.model

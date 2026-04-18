@@ -1,0 +1,56 @@
+item_id,name,tags,mood,time_of_day,region,diet,spice_level,calories,description
+1,Paneer Tikka,indian spicy vegetarian starter grilled,happy,dinner,north-indian,veg,high,320,Chunks of soft paneer marinated in spiced yogurt and grilled to perfection
+2,Chicken Biryani,indian spicy meat rice dinner,happy,dinner,north-indian,non-veg,high,650,Aromatic long-grain rice cooked with tender chicken and whole spices
+3,Masala Dosa,indian south-indian vegetarian breakfast crispy,energetic,breakfast,south-indian,veg,medium,280,Crispy fermented rice crepe served with coconut chutney and sambar
+4,Samosa,indian spicy vegetarian snack fried,happy,snack,street-food,veg,medium,180,Crispy fried pastry stuffed with spiced potatoes and peas
+5,Chole Bhature,indian spicy vegetarian heavy lunch,energetic,lunch,north-indian,veg,high,720,Fluffy deep-fried bread with spicy chickpea curry
+6,Dal Makhani,indian creamy vegetarian lentil dinner,sad,dinner,north-indian,veg,low,380,Slow-cooked black lentils simmered in buttery tomato gravy
+7,Butter Chicken,indian creamy meat curry dinner,happy,dinner,north-indian,non-veg,medium,520,Tender chicken in rich tomato-butter-cream sauce
+8,Idli Sambar,south-indian vegetarian healthy breakfast,tired,breakfast,south-indian,veg,low,220,Steamed rice cakes paired with lentil vegetable stew
+9,Pav Bhaji,street-food indian vegetarian spicy,happy,snack,street-food,veg,high,450,Mashed spiced vegetables served with buttered bread rolls
+10,Fish Curry,coastal indian spicy seafood dinner,happy,dinner,coastal,non-veg,high,440,Fresh fish cooked in tangy coconut and tamarind gravy
+11,Aloo Paratha,indian punjabi breakfast vegetarian,energetic,breakfast,north-indian,veg,low,360,Whole wheat flatbread stuffed with spiced mashed potatoes
+12,Rajma Chawal,indian vegetarian comfort lunch,sad,lunch,north-indian,veg,medium,540,Red kidney beans curry served over steamed basmati rice
+13,Hyderabadi Biryani,indian spicy meat rice mughlai,happy,dinner,mughlai,non-veg,high,700,Royal biryani with tender mutton and aromatic dum cooking
+14,Uttapam,south-indian vegetarian breakfast,tired,breakfast,south-indian,veg,low,250,Thick pancake topped with vegetables and fresh herbs
+15,Vada Pav,street-food indian vegetarian snack,happy,snack,street-food,veg,high,300,Mumbai's iconic spiced potato fritter in a soft bun
+16,Palak Paneer,indian vegetarian healthy dinner,sad,dinner,north-indian,veg,low,310,Fresh cottage cheese cubes in creamy spinach gravy
+17,Kolhapuri Chicken,indian spicy meat dinner,energetic,dinner,coastal,non-veg,very-high,480,Fiery chicken curry with Kolhapuri spice blend
+18,Rasam,south-indian healthy light dinner soup,tired,dinner,south-indian,veg,medium,90,Thin tangy tamarind pepper soup good for digestion
+19,Banana Leaf Meal,south-indian vegetarian complete lunch,happy,lunch,south-indian,veg,medium,800,Traditional full-course meal served on banana leaf
+20,Seekh Kebab,indian mughlai non-veg starter,happy,dinner,mughlai,non-veg,medium,280,Minced meat skewers with fresh herbs grilled over charcoal
+21,Poha,indian vegetarian breakfast light,tired,breakfast,north-indian,veg,low,200,Flattened rice cooked with turmeric onions and peanuts
+22,Upma,south-indian vegetarian breakfast healthy,tired,breakfast,south-indian,veg,low,220,Savory semolina porridge with vegetables and mustard seeds
+23,Missi Roti,indian rajasthani vegetarian bread,energetic,lunch,rajasthani,veg,medium,280,Gram flour flatbread with spices
+24,Laal Maas,indian rajasthani spicy meat,energetic,dinner,rajasthani,non-veg,very-high,550,Fiery Rajasthani mutton curry in red chili gravy
+25,Gatte Ki Sabzi,indian rajasthani vegetarian,happy,lunch,rajasthani,veg,medium,340,Gram flour dumplings in spicy yogurt gravy
+26,Appam,south-indian vegetarian breakfast,tired,breakfast,south-indian,veg,low,190,Lacy rice hoppers with coconut milk stew
+27,Kerala Fish Fry,coastal spicy seafood snack,happy,snack,coastal,non-veg,high,320,Crispy spiced fish shallow fried in coconut oil
+28,Dhokla,gujarati healthy vegetarian snack,energetic,snack,gujarati,veg,low,150,Steamed fermented gram flour cake with mustard tempering
+29,Thepla,gujarati vegetarian breakfast snack,tired,breakfast,gujarati,veg,low,240,Spiced fenugreek flatbread popular in Gujarat
+30,Undhiyu,gujarati vegetarian winter,happy,dinner,gujarati,veg,medium,420,Mixed winter vegetable curry cooked Gujarati style
+31,Misal Pav,maharashtrian spicy vegetarian,energetic,breakfast,street-food,veg,very-high,380,Spicy sprouted moth bean curry topped with farsan
+32,Puran Poli,maharashtrian sweet vegetarian,happy,snack,gujarat,veg,none,310,Sweet flatbread stuffed with jaggery and chana dal
+33,Bisi Bele Bath,karnataka vegetarian comfort dinner,sad,dinner,south-indian,veg,medium,480,Karnataka-style rice lentil vegetable one-pot dish
+34,Chettinad Chicken,south-indian spicy non-veg,energetic,dinner,south-indian,non-veg,very-high,510,Aromatic Chettinad spice chicken curry
+35,Prawn Masala,coastal spicy seafood dinner,happy,dinner,coastal,non-veg,high,380,Juicy prawns in spiced coconut masala
+36,Mutton Rogan Josh,kashmiri spicy non-veg,happy,dinner,north-indian,non-veg,high,620,Slow braised mutton in Kashmiri spice gravy
+37,Yakhni Pulao,kashmiri mild meat rice,sad,dinner,north-indian,non-veg,low,580,Fragrant rice cooked in aromatic meat broth
+38,Kulfi,indian sweet dessert,happy,snack,north-indian,veg,none,280,Traditional Indian frozen milk dessert with pistachios
+39,Gulab Jamun,indian sweet dessert,happy,snack,north-indian,veg,none,340,Soft milk dumplings soaked in rose-flavored sugar syrup
+40,Jalebi,indian sweet street-food,happy,breakfast,street-food,veg,none,300,Crispy spirals soaked in saffron sugar syrup
+41,Rasgulla,bengali sweet dessert,happy,snack,eastern,veg,none,180,Soft spongy cottage cheese balls in light syrup
+42,Mishti Doi,bengali dessert sweet,sad,snack,eastern,veg,none,200,Sweetened fermented yogurt in traditional earthen pots
+43,Macher Jhol,bengali fish curry healthy,tired,dinner,eastern,non-veg,medium,320,Light mustard-flavored Bengali fish curry
+44,Aloo Dum Biryani,vegetarian spicy rice,sad,dinner,eastern,veg,high,560,Spicy baby potato biryani cooked on slow dum
+45,Pani Puri,street-food spicy vegetarian snack,happy,snack,street-food,veg,high,150,Crispy hollow puris filled with tangy tamarind water
+46,Bhel Puri,street-food vegetarian snack,happy,snack,street-food,veg,medium,180,Puffed rice mixed with vegetables tangy chutneys and sev
+47,Dahi Vada,south-indian vegetarian snack,tired,snack,south-indian,veg,low,220,Soft lentil fritters soaked in yogurt with chutneys
+48,Rava Kesari,south-indian sweet breakfast dessert,happy,breakfast,south-indian,veg,none,260,Semolina halwa with saffron cashews and raisins
+49,Chicken 65,south-indian spicy non-veg starter,energetic,snack,south-indian,non-veg,very-high,310,Deep-fried spicy chicken marinated in curry leaves and spices
+50,Coconut Chutney,south-indian condiment healthy,tired,breakfast,south-indian,veg,low,80,Fresh coconut ground with green chilies and tempered with curry leaves
+51,Lassi,punjabi drink vegetarian,happy,breakfast,north-indian,veg,none,240,Refreshing yogurt-based drink sweet or salted
+52,Masala Chai,indian beverage,tired,breakfast,north-indian,veg,none,60,Spiced Indian milk tea with ginger cardamom and cinnamon
+53,Kadhi Pakora,punjabi vegetarian comfort,sad,lunch,north-indian,veg,medium,420,Gram flour fritters in tangy yogurt-besan gravy
+54,Sarson Da Saag,punjabi winter vegetarian,sad,dinner,north-indian,veg,medium,280,Slow-cooked mustard greens with makki ki roti
+55,Tandoori Chicken,punjabi non-veg starter grilled,happy,dinner,north-indian,non-veg,high,350,Whole chicken marinated in yogurt and tandoori spices

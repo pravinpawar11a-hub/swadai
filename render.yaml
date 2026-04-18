@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: swadai-food-app
+    runtime: python
+    region: singapore        # Closest to India
+    plan: free
+
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+
+    envVars:
+      - key: SPOONACULAR_API_KEY
+        sync: false          # Fill in manually in Render dashboard
+
+      # Uncomment and set to your Render PostgreSQL URL for production persistence
+      # - key: DATABASE_URL
+      #   fromDatabase:
+      #     name: swadai-db
+      #     property: connectionString
+
+    autoDeploy: true
